@@ -1,4 +1,5 @@
-
+## 数据库规范
+* [数据库脚本规范](https://github.com/Tencent/bk-ci/blob/master/support-files/sql/README.MD)
 ## 研发商店
 
 ### 插件
